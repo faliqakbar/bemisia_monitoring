@@ -13,3 +13,4 @@ server/dist/
 .venv-modal/
 __pycache__/
 .venv-label/
+/bemisia_AI/
